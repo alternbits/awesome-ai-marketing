@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Fenn.sh](https://fenn.sh)**  
+  AI visibility tool that checks whether ChatGPT, Claude, Gemini, Perplexity and Grok mention your business for the questions customers ask, then drafts content and site fixes to earn more mentions.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
