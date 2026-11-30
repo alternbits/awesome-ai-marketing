@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[Carousel Studio](https://carousel-studio.richexplorer.com/)**  
+  Desktop app that turns a topic into a researched, on-brand Instagram carousel and a matching vertical reel, using your own AI provider key.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
