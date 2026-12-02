@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[Spreadcast](https://spreadcast.app)**  
+  A social media scheduler and marketing automation tool that designs branded posts, writes a caption for each network and schedules them to Instagram, TikTok, LinkedIn, Facebook, Threads, YouTube, Pinterest and more from one calendar.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
