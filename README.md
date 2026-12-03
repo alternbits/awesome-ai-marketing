@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[Ads Control Center](https://adscontrol.center)**  
+  Meta ads management for agencies where an AI assistant drafts campaign changes, a named teammate approves each one, and every step is kept in an audit record.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
