@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[Kling AI](https://kling.ai/app/mcp/guide)**  
+  Official AI video and image generation studio, developer API, and OAuth 2.1 MCP server for producing product ads, social reels, and brand-consistent visual campaigns.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
