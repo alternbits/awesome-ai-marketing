@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Rankwise](https://tryrankwise.com)**  
+  AI SEO tool that finds the keywords your buyers search, writes sourced articles and publishes them to your blog. It also checks whether ChatGPT, Perplexity and Claude name your business.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
