@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Sitewalk](https://sitewalkseo.com/)**  
+  Technical SEO audits that run inside ChatGPT, with monitoring that emails you when a new serious problem appears.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
