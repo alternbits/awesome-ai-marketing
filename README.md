@@ -86,6 +86,9 @@ By **[Altern](https://altern.ai)**
 
 - **[Moosend](https://www.moosend.com)**  
   AI-powered email marketing tool designed for creating and automating campaigns to increase engagement and conversions.
+- **[Poptin](https://www.poptin.com/mcp/)**  
+  Connect an AI assistant to draft email campaigns, build audience segments, and compare signup popup and form performance.
+
 
 ## Social Media Advertising
 
