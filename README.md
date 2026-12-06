@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[ViewGum](https://viewgum.com)**  
+  An AI short video editor for businesses: type a topic and get a finished vertical video for TikTok, Instagram Reels and YouTube Shorts with script, voice, captions and sound, then change it on a timeline or by asking.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
