@@ -129,6 +129,9 @@ By **[Altern](https://altern.ai)**
 - **[Frase](https://www.frase.io)**  
   AI-driven content research and writing tool for SEO, helping marketers create optimized content that ranks well on search engines.
 
+- **[Lanesra AI](https://lanesra.ai)**  
+  GEO/AEO analytics platform that tracks how ChatGPT, Gemini, Google AI and Perplexity describe a brand, with daily prompt tracking and competitor comparison.
+
 - **[Clearscope](https://www.clearscope.io)**  
   An AI-powered SEO tool for content optimization, helping marketers create well-researched content that ranks highly on search engines.
 
