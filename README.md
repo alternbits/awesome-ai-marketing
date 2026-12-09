@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[AIADS](https://aiads.im/ai-video-ad-generator)**  
+  Browser-native AI video ad generator turning one prompt or product photo into 5–10s hook video ads for TikTok, Reels, Shorts, and X with pay-as-you-go credits.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
