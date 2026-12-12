@@ -84,6 +84,9 @@ By **[Altern](https://altern.ai)**
 - **[Sendinblue](https://www.sendinblue.com)**  
   Email marketing software with AI-driven features for creating personalized campaigns, automation, and analytics.
 
+- **[MCPMails](https://mcpmails.com)**  
+  Remote MCP server and HTTP x402 router enabling AI agents to run custom-domain email fleets alongside physical USPS direct mail (photo postcards, letters, Certified Mail, bulk CSV, and EDDM drops).
+
 - **[Moosend](https://www.moosend.com)**  
   AI-powered email marketing tool designed for creating and automating campaigns to increase engagement and conversions.
 
