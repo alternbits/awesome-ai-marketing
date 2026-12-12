@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)**
+  Connects an AI agent to market monitoring, LinkedIn content scheduling and a shared CRM so marketers can qualify prospects and follow opportunities from first contact through close.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
