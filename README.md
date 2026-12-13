@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[TeleTraff](https://teletraff.com/en)**  
+  Cloud AI platform for Telegram lead generation, automated account warmup, AI commenting, audience parsing, unified inbox, and remote MCP integration.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
