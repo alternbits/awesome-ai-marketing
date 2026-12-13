@@ -138,6 +138,12 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)**  
+  Open-source (MIT) MCP server for Claude that pulls Google Search Console, GA4, Bing Webmaster and IndexNow data, crawls a site, and checks AI-readiness and AI visibility in ChatGPT, Claude and Perplexity. Free, runs locally.
+
+- **[Publishr MCP](https://github.com/CancelYourSaas/publishr-mcp)**  
+  Open-source (MIT) MCP server that writes, scores and publishes SEO articles from Claude to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Free, runs locally.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
