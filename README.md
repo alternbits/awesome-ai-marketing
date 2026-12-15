@@ -137,6 +137,8 @@ By **[Altern](https://altern.ai)**
 
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
+- **[SeoByAgents](https://seobyagents.com)**
+  SEO and AI-visibility research for AI agents through MCP, REST and a CLI; keyword, SERP, domain and backlink data with per-call pricing and spend limits.
 
 ## Customer Support
 
