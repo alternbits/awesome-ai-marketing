@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[Leadsets](https://www.leadsets.ai)**  
+  Flat-priced B2B contact and company data API and remote MCP server for AI agents, returning verified email status, match reasons, and checked_at dates.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
