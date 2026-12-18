@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[FirstSales](https://firstsales.io)**  
+  AI SDR for cold email that finds and verifies leads, drafts a personal email for each prospect for review, then sends and follows up.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
