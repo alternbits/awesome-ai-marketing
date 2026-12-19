@@ -138,6 +138,8 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Cytd](https://www.cytd.ai)**  
+  AI visibility platform that tracks how a business appears in ChatGPT, Gemini, Perplexity and Copilot answers, with a managed service that implements the fixes.
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
