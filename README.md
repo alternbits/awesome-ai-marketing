@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[traxy](https://traxy.ai)**  
+  AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell, with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for ICP prospecting and LinkedIn and email outbound.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
