@@ -147,6 +147,7 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 - **[Peec AI](https://peec.ai)**: Prompt tracking, share of voice and source analysis for marketing teams.
 - **[Profound](https://www.tryprofound.com)**: Enterprise-grade AI visibility platform.
 - **[SE Ranking AI Overviews Tracker](https://seranking.com/ai-overviews-tracker.html)**: Focused on Google AI Overviews: which keywords trigger them and who gets cited.
+- **[Cytd](https://www.cytd.ai)**: AI visibility across ChatGPT, Gemini, Perplexity and Copilot, plus a managed service that does the fixes behind the score.
 
 ### Visibility Trackers (Open Source)
 
