@@ -124,6 +124,7 @@ By **[Altern](https://altern.ai)**
 ## SEO & Search Optimization
 
 - **[Surfer](https://www.surferseo.com)**  
+- **[Amarkos](https://amarkos.com/)**  Agentic SEO and GEO marketing software for businesses and agencies, with link building, AI search visibility tracking, and a white-label API.
   AI-powered SEO tool that helps optimize web pages by analyzing search engine ranking factors and providing actionable optimization suggestions.
 
 - **[Frase](https://www.frase.io)**  
