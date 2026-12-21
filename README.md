@@ -162,6 +162,7 @@ By **[Altern](https://altern.ai)**
 - [Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation) - A curated list of tools, strategies, playbooks, and resources for generating, qualifying, and converting leads.
 - **[Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools)**  
   A collection of curated AI tools for various use cases, including marketing, business, and technology.
+- **[From a Product Photo to a Customer-Approved Poster (Chinese)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide)** — A small-retailer workflow for setting up a brief, making a draft, manually checking product details and pricing text, and handing off the approved asset.
 
 ## Contributing
 
