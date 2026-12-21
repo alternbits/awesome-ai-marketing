@@ -101,6 +101,9 @@ By **[Altern](https://altern.ai)**
 - **[Roc Search](https://rocsearch.com)**  
   An AI-based search platform that enhances social media marketing by delivering relevant search results and campaign insights.
 
+- **[Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/)**  
+  Lets an AI assistant search LinkedIn and Meta ads by brand and retrieve the original creative through MCP.
+
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
