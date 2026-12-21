@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[B2B Influencers](https://b2binfluencer.marketing/)**  
+  Compare creators for sponsored posts using AI summaries of their work and links to their disclosed brand deals.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
