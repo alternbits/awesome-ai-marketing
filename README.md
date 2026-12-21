@@ -136,6 +136,7 @@ By **[Altern](https://altern.ai)**
   A comprehensive SEO tool with AI-powered insights for keyword research, competitive analysis, and website optimization.
 
 - **[Moz](https://www.moz.com)**  
+- **[SupaSEO](https://supaseo.dev)** - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
 ## Customer Support
