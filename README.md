@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[URL2Pin](https://url2pin.com)**  
+  AI Pinterest pin generator that turns product and blog links into ready pins with keyword titles and descriptions, keeps affiliate tags, and schedules them to Pinterest.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
