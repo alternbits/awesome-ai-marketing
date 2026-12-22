@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[Autotouch AI](https://www.autotouch.ai)**  
+  AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel outreach (email, LinkedIn, parallel dialer), 2-way Attio/HubSpot CRM sync, and remote MCP server.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
