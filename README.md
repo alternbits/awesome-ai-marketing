@@ -89,6 +89,8 @@ By **[Altern](https://altern.ai)**
 
 ## Social Media Advertising
 
+- [PostEverywhere](https://posteverywhere.ai) - AI-powered social media scheduling and cross-posting platform across LinkedIn, X, Instagram, TikTok, YouTube, and Threads.
+
 - **[Smartly.io](https://www.smartly.io)**  
   AI-powered platform for automating and optimizing social media ads across platforms like Facebook, Instagram, and Pinterest.
 
