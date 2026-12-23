@@ -103,6 +103,8 @@ By **[Altern](https://altern.ai)**
 
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
+- **[MartLLM](https://martllm.com)**  
+  Turns a product link or prompt into product shots and short video ads, quoting the cost before each call.  
 
 ## Analytics
 
