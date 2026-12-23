@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[RevenueGPT](https://revenuegpt.ai)**  
+  Builds an outbound campaign from your website, then sends cold email, places calls and collects replies in one inbox.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
