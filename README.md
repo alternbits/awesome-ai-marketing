@@ -98,6 +98,9 @@ By **[Altern](https://altern.ai)**
 - **[Cortex](https://www.meetcortex.com)**  
   AI-driven platform that helps businesses optimize their social media strategy through image analysis and content performance insights.
 
+- **[Eyepatch](https://eyepatchads.com/)**  
+  Mobile swipe file of long-running Meta static ads from DTC brands, tagged by angle and format, with a remote MCP server for researching ads from Claude or ChatGPT.
+
 - **[Roc Search](https://rocsearch.com)**  
   An AI-based search platform that enhances social media marketing by delivering relevant search results and campaign insights.
 
