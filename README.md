@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[Tagshop AI](https://tagshop.ai)**  
+  AI platform for creating UGC-style video ads with AI avatars and voiceovers for social media campaigns, also usable from Claude or ChatGPT through its MCP server.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
