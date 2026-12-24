@@ -58,6 +58,9 @@ By **[Altern](https://altern.ai)**
 - **[Clearbit](https://www.clearbit.com)**  
   Provides real-time data intelligence to enrich leads, segment customers, and find high-potential prospects through AI-powered data insights.
 
+- **[BrandWell](https://brandwell.ai)**  
+  Go-to-market platform with an AI agent that uses buyer intent data and visitor identification to run email and calls.
+
 - **[LeadGenius](https://www.leadgenius.com)**  
   AI-powered sales prospecting tool that automatically sources leads based on your company's target market and needs.
 
