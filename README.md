@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Am I the Answer](https://amitheanswer.com)**  
+  An AI visibility audit for local businesses that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name your business, who they recommend instead, and what to fix. Freemium, with a free check.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
