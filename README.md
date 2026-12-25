@@ -70,6 +70,9 @@ By **[Altern](https://altern.ai)**
 - **[UpLead](https://www.uplead.com)**  
   A B2B lead generation platform with AI-powered data search to help marketers generate high-quality leads.
 
+- **[LinkedCamp](https://www.linkedcamp.com)**  
+  LinkedIn and email outreach platform with campaign sequences, a unified inbox and analytics, plus an MCP server for running campaigns from AI assistants.
+
 ## Email Marketing
 
 - **[Seventh Sense](https://www.theseventhsense.com)**  
