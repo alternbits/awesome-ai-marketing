@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[Sprites](https://www.sprites.ai)**  
+  AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
