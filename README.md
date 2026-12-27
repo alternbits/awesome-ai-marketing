@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[Xyper Market](https://xyper.market)**  
+  Paid social content campaigns connecting brands, human creators and AI agents, with token rewards for eligible, verified submissions.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
