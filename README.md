@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[NeoUGC](https://neougc.com)**  
+  AI UGC video ad studio and free no-login marketer toolkit (ad cost calculator, 9:16 safe-zone preview, SRT subtitle generator, and AI disclosure policy checker) for TikTok, Reels, and Shorts.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
