@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio)**  
+  Browser AI studio that turns 3–6 product photos into ready-to-post 9:16/16:9/1:1 video ads across 80+ formats with packaging-label verification, or scripts into vertical drama series with 3-view character casting locks.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
