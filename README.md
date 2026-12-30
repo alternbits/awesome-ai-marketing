@@ -104,6 +104,9 @@ By **[Altern](https://altern.ai)**
 - **[Replai](https://www.replai.com)**  
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
+- **[ROAZ](https://roaz.app/)**  
+  Read-only Meta Ads and Google Ads AI analytics tool and remote MCP server that lets brands and agencies analyze campaigns, ads, and keywords in plain English.
+
 ## Analytics
 
 - **[PaveAI](https://www.paveai.com)**  
