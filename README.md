@@ -27,6 +27,9 @@ By **[Altern](https://altern.ai)**
 - **[Copy.ai](https://www.copy.ai)**  
   A creative assistant that generates marketing copy for blogs, emails, and advertisements using artificial intelligence.
 
+- **[Postbing](https://www.postbing.com/)**  
+  Done-for-you auto-blogging and programmatic SEO platform that plans, writes, and publishes SEO articles with FAQ schema directly to WordPress, Shopify, Webflow, and Git-based sites.
+
 - **[Writesonic](https://www.writesonic.com)**  
   AI writing assistant that generates high-quality marketing content for various needs, including blog posts, landing pages, and more.
 
