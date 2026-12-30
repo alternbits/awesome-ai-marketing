@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[APEXER](https://apexerai.com/en)**  
+  E-commerce visual production and store operations workflow platform (focused on product images, virtual try-on, detail-page sets, product video, and desktop AI Canvas across 15 interface languages, not a generic customer-support CRM), paired with 7 free zero-login client-side browser preflight utilities at [apexerai.com/en/free-tools](https://apexerai.com/en/free-tools).
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
