@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[PulseAgent](https://pulseagent.io)**  
+  AI search visibility (GEO) audit and conversion platform that scores how ChatGPT, Perplexity, and AI agents discover, trust, and convert on your website.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
