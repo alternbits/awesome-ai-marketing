@@ -121,6 +121,9 @@ By **[Altern](https://altern.ai)**
 - **[Hotjar](https://www.hotjar.com)**  
   AI-driven user behavior analytics tool that provides insights into how users interact with your website through heatmaps, session recordings, and surveys.
 
+- **[WareRushAI](https://warerushai.com)**  
+  AI-powered multichannel e-commerce unit-economics and real-time net profit analytics after shipping, marketplace commissions, and ad spend.
+
 ## SEO & Search Optimization
 
 - **[Surfer](https://www.surferseo.com)**  
