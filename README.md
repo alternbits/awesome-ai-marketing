@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[Verpeak](https://verpeak.com)**  
+  AI search visibility and citation optimization (GEO) platform that tracks brand mentions across ChatGPT, Perplexity, Claude, and Google AI Overviews, with free AI crawler and JSON-LD checkers.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
