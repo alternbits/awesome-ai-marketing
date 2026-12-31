@@ -35,6 +35,7 @@ By **[Altern](https://altern.ai)**
 
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
+- [AI Growth Copilot](https://neocortexai.in/ai-growth-copilot) - Chrome extension for multi-platform social media distribution across Reddit, LinkedIn, and X with built-in GEO/SEO audits.
 
 ## Personalization
 
