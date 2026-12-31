@@ -121,6 +121,9 @@ By **[Altern](https://altern.ai)**
 - **[Hotjar](https://www.hotjar.com)**  
   AI-driven user behavior analytics tool that provides insights into how users interact with your website through heatmaps, session recordings, and surveys.
 
+- **[TokPortal MCP](https://developers.tokportal.com/mcp)**\
+  Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+
 ## SEO & Search Optimization
 
 - **[Surfer](https://www.surferseo.com)**  
