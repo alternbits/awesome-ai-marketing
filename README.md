@@ -143,6 +143,9 @@ By **[Altern](https://altern.ai)**
 - **[Ada](https://www.ada.support)**  
   AI-powered chatbot platform designed to improve customer support by automating responses and solving common issues quickly.
 
+- **[ChatPine](https://chatpine.com/skills)**<br>
+  Turns approved help material into FAQ answers that teams can test before embedding a chat widget.
+
 - **[Intercom](https://www.intercom.com)**  
   AI-driven customer service tool that helps businesses automate customer support tasks and engage with users in real-time.
 
