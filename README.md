@@ -102,6 +102,7 @@ By **[Altern](https://altern.ai)**
   An AI-based search platform that enhances social media marketing by delivering relevant search results and campaign insights.
 
 - **[Replai](https://www.replai.com)**  
+- **[SponsorRadar](https://www.sponsorradar.io)** - Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks
   AI-powered automation platform for Facebook and Google Ads to optimize ad campaigns and boost ROI.
 
 ## Analytics
